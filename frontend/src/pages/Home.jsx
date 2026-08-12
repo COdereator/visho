@@ -17,7 +17,7 @@ import img13 from '../images/13.jpeg'
 const SIZES = ["S", "M", "L", "XL", "XXL"];
 
 const PRODUCTS = [
-  { id: 1, name: "Orbit", tag: "BEST SELLER", accent: "#FF6B1A", price: 399, desc: "Front chest print. 220 GSM combed cotton, oversized fit.", img: img1 },
+  { id: 1, name: "Orbit", tag: "BEST SELLER", accent: "#FF6B1A", price: 1, desc: "Front chest print. 220 GSM combed cotton, oversized fit.", img: img1 },
   { id: 2, name: "Voltage", tag: "NEW", accent: "#2E6E62", price: 399, desc: "Bold print for people who don't do subtle. Regular fit, high-density ink.", img: img2 },
   { id: 3, name: "Blueprint", tag: "", accent: "#8A8578", price: 399, desc: "Clean, minimal print. Regular fit.", img: img3 },
   { id: 4, name: "Raw Type", tag: "LIMITED", accent: "#FF6B1A", price: 449, desc: "Oversized wordmark print. Heavyweight cotton, boxy fit.", img: img4 },
