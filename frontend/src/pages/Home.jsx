@@ -17,19 +17,19 @@ import img13 from '../images/13.jpeg'
 const SIZES = ["S", "M", "L", "XL", "XXL"];
 
 const PRODUCTS = [
-  { id: 1, name: "Orbit", tag: "BEST SELLER", accent: "#FF6B1A", price: 1, desc: "Front chest print. 220 GSM combed cotton, oversized fit.", img: img1 },
-  { id: 2, name: "Voltage", tag: "NEW", accent: "#2E6E62", price: 399, desc: "Bold print for people who don't do subtle. Regular fit, high-density ink.", img: img2 },
-  { id: 3, name: "Blueprint", tag: "", accent: "#8A8578", price: 399, desc: "Clean, minimal print. Regular fit.", img: img3 },
+  { id: 1, name: "Orbit", tag: "BEST SELLER", accent: "#FF6B1A", price: 449, desc: "Front chest print. 220 GSM combed cotton, oversized fit.", img: img1 },
+  { id: 2, name: "Voltage", tag: "NEW", accent: "#2E6E62", price: 449, desc: "Bold print for people who don't do subtle. Regular fit, high-density ink.", img: img2 },
+  { id: 3, name: "Blueprint", tag: "", accent: "#8A8578", price: 449, desc: "Clean, minimal print. Regular fit.", img: img3 },
   { id: 4, name: "Raw Type", tag: "LIMITED", accent: "#FF6B1A", price: 449, desc: "Oversized wordmark print. Heavyweight cotton, boxy fit.", img: img4 },
-  { id: 5, name: "Frequency", tag: "", accent: "#2E6E62", price: 399, desc: "Soft-hand print, regular fit.", img: img5 },
-  { id: 6, name: "Bullseye", tag: "BEST SELLER", accent: "#FF6B1A", price: 399, desc: "Front chest print. Everyday oversized tee.", img: img6 },
-  { id: 7, name: "Design 07", tag: "", accent: "#8A8578", price: 399, desc: "Front chest print. 220 GSM combed cotton. [Edit this name/price/desc]", img: img7 },
-  { id: 8, name: "Design 08", tag: "", accent: "#2E6E62", price: 399, desc: "Front chest print. 220 GSM combed cotton. [Edit this name/price/desc]", img: img8 },
-  { id: 9, name: "Design 09", tag: "", accent: "#FF6B1A", price: 399, desc: "Front chest print. 220 GSM combed cotton. [Edit this name/price/desc]", img: img9 },
-  { id: 10, name: "Design 10", tag: "", accent: "#8A8578", price: 399, desc: "Front chest print. 220 GSM combed cotton. [Edit this name/price/desc]", img: img10 },
-  { id: 11, name: "Design 11", tag: "", accent: "#2E6E62", price: 399, desc: "Front chest print. 220 GSM combed cotton. [Edit this name/price/desc]", img: img11 },
-  { id: 12, name: "Design 12", tag: "", accent: "#FF6B1A", price: 399, desc: "Front chest print. 220 GSM combed cotton. [Edit this name/price/desc]", img: img12 },
-  { id: 13, name: "Design 13", tag: "", accent: "#8A8578", price: 399, desc: "Front chest print. 220 GSM combed cotton. [Edit this name/price/desc]", img: img13 },
+  { id: 5, name: "Frequency", tag: "", accent: "#2E6E62", price: 449, desc: "Soft-hand print, regular fit.", img: img5 },
+  { id: 6, name: "Bullseye", tag: "BEST SELLER", accent: "#FF6B1A", price: 449, desc: "Front chest print. Everyday oversized tee.", img: img6 },
+  { id: 7, name: "Design 07", tag: "", accent: "#8A8578", price: 449, desc: "Front chest print. 220 GSM combed cotton. [Edit this name/price/desc]", img: img7 },
+  { id: 8, name: "Design 08", tag: "", accent: "#2E6E62", price: 449, desc: "Front chest print. 220 GSM combed cotton. [Edit this name/price/desc]", img: img8 },
+  { id: 9, name: "Design 09", tag: "", accent: "#FF6B1A", price: 449, desc: "Front chest print. 220 GSM combed cotton. [Edit this name/price/desc]", img: img9 },
+  { id: 10, name: "Design 10", tag: "", accent: "#8A8578", price: 449, desc: "Front chest print. 220 GSM combed cotton. [Edit this name/price/desc]", img: img10 },
+  { id: 11, name: "Design 11", tag: "", accent: "#2E6E62", price: 449, desc: "Front chest print. 220 GSM combed cotton. [Edit this name/price/desc]", img: img11 },
+  { id: 12, name: "Design 12", tag: "", accent: "#FF6B1A", price: 449, desc: "Front chest print. 220 GSM combed cotton. [Edit this name/price/desc]", img: img12 },
+  { id: 13, name: "Design 13", tag: "", accent: "#8A8578", price: 449, desc: "Front chest print. 220 GSM combed cotton. [Edit this name/price/desc]", img: img13 },
 ];
 
 
