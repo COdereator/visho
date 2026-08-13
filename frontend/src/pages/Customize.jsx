@@ -15,8 +15,8 @@ const TEE_OPTIONS = [
 ];
 
 const SIZES = ["S", "M", "L", "XL", "XXL"];
-const CUSTOM_PRICE_BASE = 449;
-const CUSTOM_PRICE_BOTH = 499;
+const CUSTOM_PRICE_BASE = 499;
+const CUSTOM_PRICE_BOTH = 599;
 
 const PRODUCTS = [
   { name: "Orbit", image: img1, price: 399, tag: "BEST SELLER" },
