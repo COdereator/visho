@@ -19,8 +19,8 @@ const CUSTOM_PRICE_BASE = 499;
 const CUSTOM_PRICE_BOTH = 599;
 
 const PRODUCTS = [
-  { name: "Orbit", image: img1, price: 399, tag: "BEST SELLER" },
-  { name: "Voltage", image: img2, price: 399, tag: "NEW" },
+  { name: "Orbit", image: img1, price: 449, tag: "BEST SELLER" },
+  { name: "Voltage", image: img2, price: 449, tag: "NEW" },
   { name: "Raw Type", image: img3, price: 449, tag: "LIMITED" },
 ];
 
