@@ -70,7 +70,7 @@ export default function Home() {
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 14, marginTop: 36 }}>
             <a href="#shop" className="ps-hero-cta">BROWSE THE DROP →</a>
-            <button className="ps-hero-cta outline-btn"><NavLink to='/customize'>CUSTOMIZE YOUR TEE</NavLink></button>
+            <button className="ps-hero-cta outline-btn"><NavLink to='/customize' style={{ color : 'white' }}>CUSTOMIZE YOUR TEE</NavLink></button>
           </div>
         </section>
 
