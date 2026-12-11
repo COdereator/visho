@@ -1,5 +1,6 @@
 import React, { useCallback } from "react";
 import { useStore } from "../context/StoreContext";
+import { NavLink } from 'react-router-dom'
 import img1 from '../images/1.jpeg'
 import img2 from '../images/2.jpeg'
 import img3 from '../images/3.jpeg'
@@ -69,7 +70,7 @@ export default function Home() {
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 14, marginTop: 36 }}>
             <a href="#shop" className="ps-hero-cta">BROWSE THE DROP →</a>
-            <button className="ps-hero-cta outline-btn">CUSTOMIZE YOUR TEE</button>
+            <button className="ps-hero-cta outline-btn"><NavLink to='/customize'>CUSTOMIZE YOUR TEE</NavLink></button>
           </div>
         </section>
 
